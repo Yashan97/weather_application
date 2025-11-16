@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.logo img{
+    width: 80px; 
+    height: 80px;
+}
+.hero-video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: 50%;
+    z-index: -1;                   /* Behind the content */
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+.textField{
+    border-radius: 20px;
+    padding: 5px;
+    border-color:rebeccapurple;
+    padding-left: 50px;
+}
